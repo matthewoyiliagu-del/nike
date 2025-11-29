@@ -1,0 +1,76 @@
+.thumbnail-20{
+  width:80px
+}
+
+
+.flex{
+  display: flex;
+  flex-direction:row ;
+  justify-content: space-between;
+  
+  
+}
+.search-icon{
+  width: 30px;
+  margin-left: 300px;
+}
+.option-icon{
+  width:30px;
+}
+.text-1{
+  margin-top: 80px;
+  margin-left: 80px;
+  font-family: arial;
+  color:rgb(20, 20, 20);
+  
+}
+
+.text-2{
+  font-size: 40px;
+  width: 300px;
+  font-family: arial;
+  margin-top: 0;
+  margin-left: 80px;
+  font-weight: 700;
+}
+.text-3{
+  width:360px;
+  font-family: arial;
+  margin-left: 80px;
+}
+.now-button{
+  background-color: black;
+  color:white;
+  padding: 12px 10px 12px 10px;
+  margin-left: 80px;
+  border-radius: 12px;
+}
+.flex-2{
+display: flex;
+flex-direction: row;
+position: absolute;
+top: 190px;
+right:0px ;
+
+}
+.box-1{
+  box-shadow: 0 0 9px rgba(0,0,0,5);
+  margin-right: 20px;
+}
+.text-4{
+  margin-left: 5px;
+  font-family: arial;
+  font-size: 12px;
+  font-weight: 500;
+  width: 90PX;
+
+}
+
+.box-2{
+   box-shadow: 0 0 9px rgba(0,0,0,5);
+  margin-right: 20px;
+}
+.box-3{
+    box-shadow: 0 0 9px rgba(0,0,0,5);
+  margin-right: 20px;
+}
